@@ -39,4 +39,42 @@ I decided to talk with my partner by phone later. Actually, this laptop-giving e
 
 This time, I find something new:
 Xueyan is good at arts and crafts, and she likes to give her handcrafts to some close friends. She has the wish to share her handcrafts with friends and it's a comfortable for her to do it, because that's her passion and enthusiasm. 
-The actual obstacle for her is that she didn't know  
+The actual obstacle for her is that she felt uncomfortable whenever she wants to give a gift to a not-that-closed friends.
+The obstacle is from an unsuccessful gift-giving experience, she bought her colleagues some local snacks during her trip, to avoid awkwardness, she put those snacks on her colleagues table on early morning. The tragedy was that no one noticed that, they just ate them up.
+Then I made a new plan for her, this time the target converts to help her send give gifts to colleagues/ unfamiliar people. The first thing jumped up was her handcrafts, which she is good at and interested. So I set a principle for the design: it should be a handmade gift.
+The five redesigns are here:
+
+1. An album with scenic spots shot by herself.
+2. Make a sculpture of the gift-receiver.
+3. Learn to cook donuts and make some as gifts.
+4. Invite the gift-receiver to a handcrafts workshop, share her enthusiasm with him/her.
+5. Make a comic book about the gift-receiver.
+
+Then I asked my partner her feedback, and I asked her to rate those gifts by the difficulty(5 is easiest) and willingness.
+
+1.Her comment on taking photos: outdated & abrupt. 
+Difficulty: 3/5. Willingness: 0/5.
+I thought it would be the easiest gift from the five, however, this is the hardest one because shooting photos is a little beyond her comfort zone.
+
+2.Her comment on making a sculpture: funny, interesting, long-lasting and impressive because it would probably stand on someone's table.
+Difficulty: 3/5. Willingness: 4/5.
+It should be the hardest one in my mind, but Xueyan didn't consider it a big issue, or just as difficult as shooting photos although it may take much more time.
+
+3.Comments: she has subtle interests about cooking, she may try once or twice, but it would not be a durable choice.
+Difficulty: 4.5/5. Willingness: 2/5.
+Cooking is much easier than my expectation, and her lack of willingness shows that she prefer to arts & crafts.
+
+4.Comments: a little nervous about people's feedback, but if they accept the invitation she'll be very glad.
+Difficulty: 5/5. Willingness: 5/5.
+Interest is the best teacher.
+
+5.Comments: similar with option 2, but may not be as long-lasting as a sculpture.
+Difficulty: 4/5. Willingness: 4.5/5.
+A low-cost option for her.
+
+After her feedback, I'm much clearer. For my partner, arts & crafts are her comfort zone, she is will to choose a handmade gift, it's not only about giving, but also about sharing emotions and satisfaction. Time cost is not a big issue as long as she is doing something with passion.
+
+So I generated a new solution for her:
+Teach & help her friend make a sculpture for himself/herself at a handcraft workshop.
+
+This is my first design project, it's quite simple, but it really gives me a sense of designing progress. And I feel that iteration is an inevitable step in any design. Until now, I'm not sure have I really satisfied my user's demand, but it's getting better through iteration. 
