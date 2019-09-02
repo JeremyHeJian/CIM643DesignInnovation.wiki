@@ -1,12 +1,11 @@
 The gift giving project was the first designing project we were introduced in Prof.Tran's Design Innovation class. It's basically a 60-minute (plus debrief) fast-paced project though a full design cycle. We were paired up **_to interview each other, come to a point-of-view of how they might design for their partner, ideate, and prototype a new solution to "redesign the gift-giving experience" for their partner._**(https://dschool-old.stanford.edu/groups/designresources/wiki/ed894/The_GiftGiving_Project.html)
 ![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/IMG_20190827_181015.jpg?raw=true)
-![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/IMG_20190827_181027.jpg?raw=true)
-![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/IMG_20190827_181046.jpg?raw=true)
-![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/IMG_20190827_181100.jpg?raw=true)
-![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/IMG_20190827_181121.jpg?raw=true)
-![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/IMG_20190827_181132.jpg?raw=true)
 
-At first, my partner Xueyan and I started with the latest experiences of sending gifts, mine was to give lucky money to my friends at a wedding according to the tradition, her was to give her used laptop to her younger brother during CNY. But as the interview went further, both of us found some problems. Giving lucky money at weddings was just a tradition, it's hard to redesign such kind of things, it's more like a culture and tradition thing than a gift giving experience. However, Xueyan's interview started much more smoother, I tried to dig out more and found out a few points:
+At first, my partner Xueyan and I started with the latest experiences of sending gifts, mine was to give lucky money to my friends at a wedding according to the tradition, her was to give her used laptop to her younger brother during CNY. But as the interview went further, both of us found some problems. Giving lucky money at weddings was just a tradition, it's hard to redesign such kind of things, it's more like a culture and tradition thing than a gift giving experience. 
+
+![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/IMG_20190827_181027.jpg?raw=true)
+
+However, Xueyan's interview started much more smoother, I tried to dig out more and found out a few points:
 
 1.The biggest reason of this sending is because my partner bought a new laptop.
 2.She was trying to improve her brothers coding ability through the gift, this may help him apply for a better university.
@@ -25,6 +24,8 @@ The six redesigns I've made:
 5. Buy him an Air Jordan: no more words.
 6. A year pass of a nearby park: to spend some time in the nature with family will refresh his brain and enhance the connections between family members. 
 
+![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/IMG_20190827_181046.jpg?raw=true)
+
 However, the feedbacks were not that positive:
 1. Are you serious about buying a game machine for a test taker?
 2. I don't know how to buy appropriate books for him and if I do so, he might hate me!
@@ -42,6 +43,10 @@ Xueyan is good at arts and crafts, and she likes to give her handcrafts to some 
 The actual obstacle for her is that she felt uncomfortable whenever she wants to give a gift to a not-that-closed friends.
 The obstacle is from an unsuccessful gift-giving experience, she bought her colleagues some local snacks during her trip, to avoid awkwardness, she put those snacks on her colleagues table on early morning. The tragedy was that no one noticed that, they just ate them up.
 Then I made a new plan for her, this time the target converts to help her send give gifts to colleagues/ unfamiliar people. The first thing jumped up was her handcrafts, which she is good at and interested. So I set a principle for the design: it should be a handmade gift.
+
+![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/IMG_20190827_181100.jpg?raw=true)
+
+
 The five redesigns are here:
 
 1. An album with scenic spots shot by herself.
@@ -76,5 +81,7 @@ After her feedback, I'm much clearer. For my partner, arts & crafts are her comf
 
 So I generated a new solution for her:
 Teach & help her friend make a sculpture for himself/herself at a handcraft workshop.
+
+![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/IMG_20190827_181121.jpg?raw=true)
 
 This is my first design project, it's quite simple, but it really gives me a sense of designing progress. And I feel that iteration is an inevitable step in any design. Until now, I'm not sure have I really satisfied my user's demand, but it's getting better through iteration. 
