@@ -15,8 +15,22 @@ Our project's goal is to engage and introduce a diverse group of people to a bro
 Research
 
 Audit of Design Precedents
+Miami Light Project - Precedent Design
+Live performing: open rehearsals; studio performances;informal exhibitions; 
+Supports: community participation in the creation of new work; ground-breaking international cultural exchange and research opportunities among and across disciplines;
+Education: workshops and camps for young people aspiring to careers in the arts; 
+![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/MiamiLightProgram.png?raw=true)
 
-Review of existing work and products. Design precedents are anything that already exists that can inform or influence your design. This includes anything that can create meaning for your design solution or even help you communicate it to others (for example, “it’s like Uber for _____ ” would mean that Uber is a design precedent even if the scenario in which someone uses the new product is much different from a scenario in which someone currently uses Uber).
+Miami Jazz Cooperative - Precedent Design
+Nonprofit organization
+ Mission: establish and operate a dedicated jazz facility in Miami for the mutual benefit of jazz students, jazz musicians, and their audience.
+Targets:
+Students interested in performing jazz;
+A Miami-Dade County high school jazz band program(for those students who do not have access to a student jazz band in their school);
+A rehearsal space for student jazz groups;
+To provide an evening performance venue for the South Florida jazz community, including students and professionals. 
+![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/MiamiJazzCoop.png?raw=true)
+
 
 Competitive Analysis
 
