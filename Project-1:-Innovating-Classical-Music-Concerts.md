@@ -58,12 +58,23 @@ Summary of Research Findings
 Modeling
 Audience
 Who are you targeting with your design solution? (This should be at least alluded to in the Objective section and then further described here.)
-Personas
-Persona Name
+Personas:
+![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/Robert1.png?raw=true)
+![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/Robert2.png?raw=true)
+
+Persona Name: Robert
 Describe the type of person you are designing this for. Include full persona documentation (based on empathy mapping) or at least an overview of each persona plus links to the complete diagram/visual for this persona.
-Persona Name
+
+![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/Cindy1.png?raw=true)
+![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/Cindy2.png?raw=true)
+
+Persona Name: Cindy
 Describe the type of person you are designing this for. Include full persona documentation (based on empathy mapping) or at least an overview of each persona plus links to the complete diagram/visual for this persona.
-Persona Name
+
+![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/Mike1.png?raw=true)
+![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/Mike2.png?raw=true)
+
+Persona Name: Mike
 Describe the type of person you are designing this for. Include full persona documentation (based on empathy mapping) or at least an overview of each persona plus links to the complete diagram/visual for this persona.
 
 Concept Map
