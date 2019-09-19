@@ -19,6 +19,8 @@ Miami Light Project - Precedent Design
 Live performing: open rehearsals; studio performances;informal exhibitions; 
 Supports: community participation in the creation of new work; ground-breaking international cultural exchange and research opportunities among and across disciplines;
 Education: workshops and camps for young people aspiring to careers in the arts; 
+
+
 ![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/MiamiLightProgram.png?raw=true)
 
 Miami Jazz Cooperative - Precedent Design
