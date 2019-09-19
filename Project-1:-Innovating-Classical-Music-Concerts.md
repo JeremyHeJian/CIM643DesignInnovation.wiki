@@ -58,24 +58,107 @@ Summary of Research Findings
 Modeling
 Audience
 Who are you targeting with your design solution? (This should be at least alluded to in the Objective section and then further described here.)
+
 Personas:
+
+Persona Name: Robert
+
+Robert likes to go to bed early. He is a morning person and enjoys taking walks in the parks of Coral Gables. He likes traditional orchestra and opera, but is not a fan of modern music. In his free time, he also teaches philosophy to young adults.
+
+Age: 75
+Work: Retired Philosophy professor
+Family: Has a girlfriend
+Location: Coral Gables
+Character: The Retired Professor 
+
+Goals:
+
+Wants a quiet retirement
+Wants to enjoy outdoors
+Wants to keep contact with his kids and grandkids
+Share knowledge with young generations
+
+Frustrations:
+
+Music concerts are held late
+Back pain
+Sometimes feels lonely
+Modern music is too noisy
+
+Quotes:
+“This new season calendar is ridiculous, can you believe they’re no classical performances? They really need to bring back the classics.”
+
+
 ![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/Robert1.png?raw=true)
 ![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/Robert2.png?raw=true)
 
-Persona Name: Robert
-Describe the type of person you are designing this for. Include full persona documentation (based on empathy mapping) or at least an overview of each persona plus links to the complete diagram/visual for this persona.
+
+
+
+Persona Name: Cindy
+Robert likes to go to bed early. He is a morning person and enjoys taking walks in the parks of Coral Gables. He likes traditional orchestra and opera, but is not a fan of modern music. In his free time, he also teaches philosophy to young adults.
+
+Age: 32
+Work: HR 9-5
+Family: Married with 2 children
+Location: Kendall
+Character: The Working Mom
+
+Goals:
+    
+Wants to be a good mom
+Wants to  hang out w/ friends
+Keep the family together
+Wants kids to be successful
+Gets ahead in her career
+Wants to stay fit
+Wants her kids be more cultured
+
+Frustrations:
+    
+Doesn’t have free time to go out
+Unable to keep balance between work and life
+Wants kids to do more than watch TV
+
+
+Quotes:
+“I love going out, I just really wish there were more places I could bring the kids, you know?”
+
 
 ![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/Cindy1.png?raw=true)
 ![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/Cindy2.png?raw=true)
 
-Persona Name: Cindy
-Describe the type of person you are designing this for. Include full persona documentation (based on empathy mapping) or at least an overview of each persona plus links to the complete diagram/visual for this persona.
+
+
+
+Persona Name: Mike
+
+Mike is an artist, tech-nerd, and has his own YouTube channel. He composes music in his bedroom, and wants to learn more about coding. He prefers to talk with friends online rather than his schoolmates. He plays video games and his idol is Bugha (fortnite championship winner).
+
+Age: 16
+Work: High school student
+Family: Lives with parents
+Location: Miami Gardens
+Character: The Artist Tech Nerd
+
+Goals:
+    
+Wants to be a youtube artist
+Wants to be able to go to more hip hop concerts
+Wants to check out the latest tech
+Wants to get popular
+
+Frustrations:
+  
+Music events are expensive
+Doesn’t like talking to ordinary classmates
+New techs are expensive
+Can’t balance hobbies and academics
+
+
 
 ![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/Mike1.png?raw=true)
 ![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/Mike2.png?raw=true)
-
-Persona Name: Mike
-Describe the type of person you are designing this for. Include full persona documentation (based on empathy mapping) or at least an overview of each persona plus links to the complete diagram/visual for this persona.
 
 Concept Map
 A visual that shows how your ideas/concepts are interrelated (examples).
