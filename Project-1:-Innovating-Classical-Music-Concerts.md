@@ -1,21 +1,34 @@
-Project 1: Innovating Classical Music Concerts
+# Project 1: Innovating Classical Music Concerts
 Team: 			Lorena Lopez
 			Jian He
 			John Petit
 			Yvonne Tsu
 
 Date Created:		Aug 28, 2019
-Date Last Updated:	Sep 16, 2019
 
-Project Overview
+Date Last Updated:	Oct 1, 2019
 
-Purpose
+## Project Overview
+
+### Purpose
+In recent years, the live performing arts have struggled to find new ways to engage their audiences. 
 Our project's goal is to engage and introduce a diverse group of people to a broad range of music. We tried to create a big musical event so that both musicians and audiences would get benefits, especially for those genres of music which are not that popular today.
 
-Research
+### Objective
+Our goal is to redesign the live arts experience to help improve audience engagement. 
+* Engage and introduce a diverse group of people to a broad range of music.
+* Build connections between performers and audiences.
+* Inspire and educate people who want to be a performer.
 
-Audit of Design Precedents
-Miami Light Project - Precedent Design
+
+
+
+
+
+## Research
+
+### Audit of Design Precedents
+* Miami Light Project - Precedent Design
 Live performing: open rehearsals; studio performances;informal exhibitions; 
 Supports: community participation in the creation of new work; ground-breaking international cultural exchange and research opportunities among and across disciplines;
 Education: workshops and camps for young people aspiring to careers in the arts; 
@@ -23,26 +36,27 @@ Education: workshops and camps for young people aspiring to careers in the arts;
 
 ![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/MiamiLightProgram.png?raw=true)
 
-Miami Jazz Cooperative - Precedent Design
-Nonprofit organization
- Mission: establish and operate a dedicated jazz facility in Miami for the mutual benefit of jazz students, jazz musicians, and their audience.
+* Miami Jazz Cooperative
+Mission: establish and operate a dedicated jazz facility in Miami for the mutual benefit of jazz students, jazz musicians, and their audience.
 Targets:
+
 Students interested in performing jazz;
+
 A Miami-Dade County high school jazz band program(for those students who do not have access to a student jazz band in their school);
-A rehearsal space for student jazz groups;
-To provide an evening performance venue for the South Florida jazz community, including students and professionals. 
+
+A rehearsal space for student jazz groups;To provide an evening performance venue for the South Florida jazz community, including students and professionals. 
 ![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/MiamiJazzCoop.png?raw=true)
 
 
-Competitive Analysis
+### Competitive Analysis
 
 Summarize your team’s evaluation of ‘competitor’ products such as websites, apps, etc.. Competitor products differ from precedents in that precedents are not necessarily in direct competition with your target users or stakeholders. Document how yours is/would be different. 
 
-Heuristic Review
+### Heuristic Review
 
 Summarize your team’s heuristic review of existing ‘competitor’ products.
 
-Stakeholders
+### Stakeholders
 Include a summary of key stakeholders including your Stakeholder Mapping diagram.
 
 ![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/stakeholder1.jpeg?raw=true)
@@ -52,11 +66,11 @@ classical music
 ![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/stakeholder3.jpeg?raw=true)
 ballet
 
-User Interviews and Observations
+### User Interviews and Observations
 
 Outline your interview process. How did you select your interviewees? Which stakeholder group(s) are they part of? Who are they demographically? Include a summary of each interview conducted by your project team. 
 
-Interview Questions
+### Interview Questions
 List the questions you prepared ahead of the interview. You may not ask all these questions to each interviewee but think of this as your bank of prepared questions. If you find that during the interview, you have pressing questions that are not in this list, definitely ask them. Completing this ahead of time ensures you are prepared to have a productive interview.
 Interview Findings and Observations
 You should use interview worksheet(s) to help design the interviews and take notes. Keep these sheets for your reference, scan/take photos of them for your online documentation and to share with your team members. Include links and thumbnail images to them here.
@@ -68,14 +82,14 @@ Summarize what you learned and observed for each interview. What did you learn v
 Interview: Interviewee Name
 Summarize what you learned and observed for each interview. What did you learn via your interviews? Describe any patterns or general insights you discovered through your interviewing. (You may want to link to supporting materials that detail more for each interview. Here you can provide a more high-level summary of key insights.)
  
-Summary of Research Findings
+### Summary of Research Findings
  Then synthesize your findings after conducting the interview here. 
 
-Modeling
-Audience
+## Modeling
+### Audience
 Who are you targeting with your design solution? (This should be at least alluded to in the Objective section and then further described here.)
 
-Personas:
+### Personas:
 
 Persona Name: Robert
 
@@ -176,12 +190,12 @@ Can’t balance hobbies and academics
 ![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/Mike1.png?raw=true)
 ![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/Mike2.png?raw=true)
 
-Concept Map
+### Concept Map
 A visual that shows how your ideas/concepts are interrelated (examples).
 This may include representing domain factors beyond individual users and customers.
 
-Requirements Definition
-User Scenarios (Context Scenarios)
+## Requirements Definition
+### User Scenarios (Context Scenarios)
 Scenarios or stories about the ideal user experiences explain how the product fits into each persona's life and environment, and how it helps them achieve their goals. You should have at least a couple scenarios for each persona.
 Scenario Name
 Describe a sample scenarios for how this product would actually be used and from the perspective of one of your user persona(s). Use visuals including Storyboards and media such as Animatics and other video/time-based media.
@@ -190,11 +204,11 @@ Describe a sample scenarios for how this product would actually be used and from
 Scenario Name
 Describe a sample scenarios for how this product would actually be used and from the perspective of one of your user persona(s). Use visuals including Storyboards and media such as Animatics and other video/time-based media.
 
-Requirements (Design Considerations)
+### Requirements (Design Considerations)
 Describe necessary capabilities of the product. What are the key factors that drive your design solution. For example: what are the functional and data needs, user mental models, design imperatives, product vision, business requirements, technology needed? 
 
 Diagrams are welcome and encouraged throughout this section.
-Key Functionality
+### Key Functionality
 What are the key factors that drive your design solution?
 What should a user be able to do? When (how quickly) can they do it?
 What are key features that the app must have in order for the user to successfully use it?
