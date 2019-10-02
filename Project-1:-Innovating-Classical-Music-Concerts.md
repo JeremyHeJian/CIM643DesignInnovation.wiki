@@ -257,7 +257,7 @@ Then in the middle of the performance, a mashup of Hip Hop and Jazz happened, an
 He and his friends really enjoyed it because the performance seemed improvised and it was like nothing they ever heard of
 So he went on and explored more stages that are mixing different music genres
 He had a really good time listening to all kinds of music and it inspired him to try producing mashup music when he got home as well
-
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vT9u_yjfM-V-5I93qgcltpNR3Bhph4PzR7LCdMfB32sovzQ2SXSuns5V6Ea1BPM7_KdB-ppAWsfrgxi/embed?start=false&loop=false&delayms=3000" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 
 ### Requirements
 
