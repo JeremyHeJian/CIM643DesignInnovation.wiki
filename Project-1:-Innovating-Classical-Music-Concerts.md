@@ -265,14 +265,13 @@ He had a really good time listening to all kinds of music and it inspired him to
 This festival will feature 5 main stages with different genres of music. During each set there will be a surprise “Crosswave”, meaning an artist from a different genre will joint the stage and perform a “mixed show”. This will allow the audience to experience and engage with new music styles.
 
 ### Key Functionality
-What are the key factors that drive your design solution?
-What should a user be able to do? When (how quickly) can they do it?
-What are key features that the app must have in order for the user to successfully use it?
-What are possible failure conditions and how are they handled?
-What one-time operations are done at the first execution (i.e., after installation)?
-If the user creates entries of any kind (e.g., bookmarks), what are the limitations?
-Generalize these ideas, and be as detailed and thorough as you can—because errors or misunderstandings here will mean extra work and rewriting code down the road.
-What does the application do? What application states (high-level descriptions of core user scenarios) will the user encounter (a) the first time using site, (b) when creating ___, (c) when doing X, Y, or Z)? Consider the type of feedback a user should receive with each event.
+Audience engagement of live arts performance has been consistently decreasing in recent years, so we want to design a music event to engage audiences to a broad range of music styles.
+During the events, there will be live concerts, work shops, children daycare, interactive activities, community tables, meet & greets, quite areas, livestreams to center screens and online, outdoor performances, food & drink, circle map, ADA compliant and an App.
+
+This festival will feature 5 main stages with different genres of music. During each set there will be a surprise “Crosswave”, meaning an artist from a different genre will joint the stage and perform a “mixed show”. This will allow the audience to experience and engage with new music styles.
+
+Also, there are a few challenges, one of the biggest is that some purists may hate the mashup part, and the different stages may interfere each other. For the first issue, we are going to let the audiences know there will be a mixed show during the normal performance, and the mashup will not be very long, it's just a taste of other genre's music. For the second problem, the scale of the venue would be very large and all the five stages are split widely, and we can also redesign each stage's acoustic effects.
+
 
 
 
