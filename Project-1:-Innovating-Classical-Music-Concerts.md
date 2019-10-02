@@ -239,25 +239,29 @@ The Crosswave Music Festival aims to introduce and engage the South Florida comm
 ## Requirements Definition
 ### User Scenarios
 #### Cindy
-Cindy wants to go to an event where she can take her family and socialize with friends
-She heard about Crosswave music festival on the radio 
-She goes online to do some research about it and she finds out that they have a daycare where children can learn about different music genres
-At the festival, she roams around the community center with the family
-After lunch she drops off the kids at the daycare and meets up with her friends at one of the main stages
-Cindy went to the rock stage but learned about other fascinating new music styles
-At the end of the afternoon she picks up her kids from daycare and heads home 
+Cindy wants to go to an event where she can take her family and socialize with friends.
+She heard about Crosswave music festival on the radio .
+She goes online to do some research about it and she finds out that they have a daycare where children can learn about different music genres.
+
+At the festival, she roams around the community center with the family.
+After lunch she drops off the kids at the daycare and meets up with her friends at one of the main stages.
+Cindy went to the rock stage but learned about other fascinating new music styles.
+At the end of the afternoon she picks up her kids from daycare and heads home.
+
 #### Mike
 Mike finds out about the Crosswave Music Festival through social media when he was checking out his favorite hip hop artist’s page.
-He liked it not only because it’s affordable, but also because it features a lot of different music/ genres
-He sent the link to his friends and invited them to go with him
-On the day of the event, he got ready with his friends and headed to the show
-He was excited because there are live music mashup performances
-He and his friends wondered around the festival and made their way to the Hip Hop stage
-Then in the middle of the performance, a mashup of Hip Hop and Jazz happened, and he loved it
-He and his friends really enjoyed it because the performance seemed improvised and it was like nothing they ever heard of
-So he went on and explored more stages that are mixing different music genres
-He had a really good time listening to all kinds of music and it inspired him to try producing mashup music when he got home as well
-<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vT9u_yjfM-V-5I93qgcltpNR3Bhph4PzR7LCdMfB32sovzQ2SXSuns5V6Ea1BPM7_KdB-ppAWsfrgxi/embed?start=false&loop=false&delayms=3000" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+He liked it not only because it’s affordable, but also because it features a lot of different music/ genres.
+He sent the link to his friends and invited them to go with him.
+
+On the day of the event, he got ready with his friends and headed to the show.
+He was excited because there are live music mashup performances.
+He and his friends wondered around the festival and made their way to the Hip Hop stage.
+Then in the middle of the performance, a mashup of Hip Hop and Jazz happened, and he loved it.
+He and his friends really enjoyed it because the performance seemed improvised and it was like nothing they ever heard of.
+So he went on and explored more stages that are mixing different music genres.
+
+He had a really good time listening to all kinds of music and it inspired him to try producing mashup music when he got home as well.
+
 
 ### Requirements
 
