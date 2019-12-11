@@ -25,11 +25,12 @@ Our goal is to design a game which could teach teachers some knowledge about spo
 ## Research
 
 ### Audit of Design Precedents
-* Miami Light Project
-    * Live performing: open rehearsals; studio performances;informal exhibitions; 
-    * Supports: community participation in the creation of new work; ground-breaking international cultural exchange and research opportunities among and across disciplines;
-    * Education: workshops and camps for young people aspiring to careers in the arts; 
-![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/MiamiLightProgram.png?raw=true)  
+* Life is Strange
+    * Life is strange, it has a good design in the story, especially stories for high school students, and it also talked about school bully. Players have to do many choice which can change the game end. Its good emergency help people think more about what they will do if they met this in real life.
+  
+For this game,its graphic and music are really nice to enhance the game emergency. And also good for education due to the good or bad feedback after players do something, such as a nightmare or a good end of the game.
+
+![](https://github.com/JeremyHeJian/CIM643DesignInnovation/blob/master/Screen%20Shot%202019-12-11%20at%204.54.05%20AM.png?raw=true)  
 
 * Miami Jazz Cooperative
     * Mission: establish and operate a dedicated jazz facility in Miami for the mutual benefit of jazz students, jazz musicians, and their audience.
