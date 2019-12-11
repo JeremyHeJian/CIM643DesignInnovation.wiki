@@ -286,5 +286,10 @@ Screenshots and link(s) to an interactive prototype of your design.
 link(s) to an interactive prototype:
 https://xd.adobe.com/view/f52f40ee-c948-4882-5fd2-8c36739f079b-831e/
 
-
+## Personal learnings & thoughts
+Finally, we've done this work!
+It's really a long journey on designing this game, and especially for a game which mixed each of ours thoughts.
+At beginning, we know nothing but to make a game, because all of our 3 are game lovers, and we are really interested in this topic: stop bullying, it's really meaningful for kids. Haoran and I even went to theater to see a film about school bullying. However, the execution of the game was quite complicated, I want to make a game like Detroit: Become Human(a graphic adventure game); Xueyan want to make a more abstract game, such as Tetris; Haoran want to make a game with expressing UI Design. It really took us a lot of time to decide our game's genre, and we've drawn a lot of sketches for our game. 
+Finally, it becomes a simulation game! We devided the game into a few parts: arts, coding, story & machanics, UI elements, but later we realized that it's almost impossible to code this game in such a short period, so we changed our ideas, and make it a prototype.
+We've iterated so much versions and finally we made it. For this case, I think all of us learned compromise, which is a very important part in team work, and all opinions are worthy, because you won't see how good it is unless you've tried it.
 
