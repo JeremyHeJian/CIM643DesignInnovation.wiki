@@ -1,4 +1,4 @@
-# Project 1: Teacher Simulator - A Game to Stop School Bullying
+# Project 2: Teacher Simulator - A Game to Stop School Bullying
 Team: 			Jian He
 			Haoran Zhang
 			Xueyan Zhang
